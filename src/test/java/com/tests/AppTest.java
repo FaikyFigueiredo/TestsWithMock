@@ -18,7 +18,10 @@ public class AppTest {
 
     @BeforeEach 
     void setUp() {
+        //Cria objeto mock para emular seus métodos
         this.api = mock(PaymentAPI.class);
+
+        //Define o que deve ser retornado em cada valor
         when(api.processPayment(100.00)).thenReturn(true);
         when(api.processPayment(0.00)).thenReturn(false);
         when(api.processPayment(72.89)).thenThrow(new RuntimeException("ERROR, TIME OUT"));
@@ -41,6 +44,7 @@ public class AppTest {
 
     @Test 
     public void exampleMock() {
+        //Testa o mock do paymentMethod com valores definidos antes
         PaymentMethod p = new Pix();
         p.setPaymentAPI(api);
         assertTrue(p.pay(100.0));
