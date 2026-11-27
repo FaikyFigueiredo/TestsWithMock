@@ -1,0 +1,174 @@
+[
+    {
+        "name": "Arroz Branco 5KG",
+        "price": 28.99
+    },
+    {
+        "name": "Feijão Carioca 1KG",
+        "price": 8.99
+    },
+    {
+        "name": "Açúcar Refinado 1KG",
+        "price": 4.49
+    },
+    {
+        "name": "Café em Pó 500G",
+        "price": 24.99
+    },
+    {
+        "name": "Óleo de Soja 900ML",
+        "price": 7.49
+    },
+    {
+        "name": "Farinha de Trigo 1KG",
+        "price": 5.49
+    },
+    {
+        "name": "Macarrão Espaguete 500G",
+        "price": 4.29
+    },
+    {
+        "name": "Molho de Tomate 300G",
+        "price": 2.99
+    },
+    {
+        "name": "Leite Integral 1L",
+        "price": 5.49
+    },
+    {
+        "name": "Manteiga 200G",
+        "price": 11.99
+    },
+    {
+        "name": "Margarina 500G",
+        "price": 7.99
+    },
+    {
+        "name": "Pão de Forma 500G",
+        "price": 9.99
+    },
+    {
+        "name": "Ovos 12 Unidades",
+        "price": 12.99
+    },
+    {
+        "name": "Frango Inteiro KG",
+        "price": 12.99
+    },
+    {
+        "name": "Peito de Frango KG",
+        "price": 19.99
+    },
+    {
+        "name": "Carne Bovina Moída KG",
+        "price": 34.99
+    },
+    {
+        "name": "Carne de Sol KG",
+        "price": 42.99
+    },
+    {
+        "name": "Salsicha 500G",
+        "price": 9.99
+    },
+    {
+        "name": "Queijo Mussarela 300G",
+        "price": 14.99
+    },
+    {
+        "name": "Presunto 300G",
+        "price": 10.99
+    },
+    {
+        "name": "Batata Inglesa KG",
+        "price": 6.99
+    },
+    {
+        "name": "Cebola KG",
+        "price": 5.99
+    },
+    {
+        "name": "Tomate KG",
+        "price": 7.99
+    },
+    {
+        "name": "Cenoura KG",
+        "price": 5.49
+    },
+    {
+        "name": "Banana Prata KG",
+        "price": 6.99
+    },
+    {
+        "name": "Maçã KG",
+        "price": 9.99
+    },
+    {
+        "name": "Laranja KG",
+        "price": 4.99
+    },
+    {
+        "name": "Biscoito Cream Cracker 350G",
+        "price": 5.49
+    },
+    {
+        "name": "Biscoito Recheado 130G",
+        "price": 3.49
+    },
+    {
+        "name": "Achocolatado em Pó 400G",
+        "price": 9.99
+    },
+    {
+        "name": "Sal Refinado 1KG",
+        "price": 2.49
+    },
+    {
+        "name": "Vinagre 750ML",
+        "price": 3.99
+    },
+    {
+        "name": "Detergente 500ML",
+        "price": 2.49
+    },
+    {
+        "name": "Sabão em Pó 1KG",
+        "price": 12.99
+    },
+    {
+        "name": "Água Sanitária 1L",
+        "price": 3.99
+    },
+    {
+        "name": "Desinfetante 2L",
+        "price": 7.99
+    },
+    {
+        "name": "Esponja de Louça",
+        "price": 2.99
+    },
+    {
+        "name": "Papel Higiênico 12 Rolos",
+        "price": 18.99
+    },
+    {
+        "name": "Creme Dental 90G",
+        "price": 4.99
+    },
+    {
+        "name": "Sabonete 85G",
+        "price": 2.99
+    },
+    {
+        "name": "Shampoo 350ML",
+        "price": 16.99
+    },
+    {
+        "name": "Condicionador 350ML",
+        "price": 17.99
+    },
+    {
+        "name": "Desodorante 150ML",
+        "price": 12.99
+    }
+]
